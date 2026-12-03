@@ -1,7 +1,3 @@
-# DISCONTINUED!!
-This mod is now discontinued and will not receive any more updates due to the original mod having now a NeoForge version.
-Please download the [original mod](https://github.com/dremixam/CobblemonPastureLoot) instead!
-
 # Cobblemon Pasture Loot NeoForged
 
 > Want to abandon the hunter-gatherer lifestyle and have your pastured pokémon do the work for you? This mod is for you!
@@ -9,10 +5,11 @@ Please download the [original mod](https://github.com/dremixam/CobblemonPastureL
 Cobblemon mod to make pastured pokémon randomly drop items from their loot table. The items are dropped at the pokémon's location.
 
 Currently available for Cobblemon 1.7.1+ on NeoForge for Minecraft 1.21.1
+For Cobblemon 1.8.1+ use versions 1.0.0 ahead!
 
 ## NOTE!
-This mod is a NeoForge port of the [**Cobblemon Pasture Loot**](https://github.com/dremixam/CobblemonPastureLoot) mod from DrEmixam.
-For the Fabric version, please refer to the original mod!
+This mod is a NeoForge port of the [**Cobblemon Pasture Loot**](https://github.com/dremixam/CobblemonPastureLoot) mod made by DrEmixam.
+For the Fabric version, please refer to the original mod on Modrinth or the port made by Gaming_Reseller on CurseForge!
 
 ## Settings
 Edit the `config/PastureLoot.json` file to change the settings.
@@ -57,3 +54,6 @@ Edit the `config/PastureLoot.json` file to change the settings.
     "flatten_item_quantity": false
 }
 ```
+
+## Discord
+Join our [Discord Server](https://discord.gg/dWPMEaWmVV) to report bugs, leave suggestions and interact with other players!

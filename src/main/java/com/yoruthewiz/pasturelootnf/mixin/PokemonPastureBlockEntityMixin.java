@@ -65,11 +65,9 @@ public abstract class PokemonPastureBlockEntityMixin {
                                     if (item != null) {
                                         ItemStack stack = new ItemStack(item, 1);
                                         world.addFreshEntity(new ItemEntity(world, entity.getX(), entity.getY(), entity.getZ(), stack));
-                                        LOGGER.debug("Dropped {} from {} at {}", stack, pokemon.getSpecies().getName(), pos);
                                     }
                                 } else {
                                     itemDropEntry.drop(entity, serverWorld, entity.position(), null);
-                                    LOGGER.debug("Dropping {} from {} with quantityRange={} at {}", itemDropEntry.getItem(), pokemon.getSpecies().getName(), itemDropEntry.getQuantityRange(), pos);
                                 }
                             }
                         }

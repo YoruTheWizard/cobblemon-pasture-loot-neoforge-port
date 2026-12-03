@@ -81,10 +81,12 @@ configurations {
 }
 
 dependencies {
-    implementation "com.cobblemon:neoforge:1.7.1+1.21.1"
-    implementation "thedarkcolour:kotlinforforge-neoforge:5.10.0"
-    testImplementation "org.junit.jupiter:junit-jupiter-api:5.10.0"
-    testRuntimeOnly "org.junit.jupiter:junit-jupiter-engine:5.10.0"
+    implementation "com.cobblemon:neoforge:${property("cobblemon_version")}"
+    runtimeOnly "com.cobblemon:neoforge:${property("cobblemon_version")}"
+    implementation "thedarkcolour:kotlinforforge-neoforge:${property("kotlin_version")}"
+    runtimeOnly "thedarkcolour:kotlinforforge-neoforge:${property("kotlin_version")}"
+    testImplementation "org.junit.jupiter:junit-jupiter-api:${property("kotlin_version")}"
+    testRuntimeOnly "org.junit.jupiter:junit-jupiter-engine:${property("kotlin_version")}"
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
@@ -97,7 +99,9 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
             mod_name               : mod_name,
             mod_license            : mod_license,
             mod_version            : mod_version,
+            cobblemon_version      : cobblemon_version,
             cobblemon_version_range: cobblemon_version_range,
+            kotlin_version         : kotlin_version,
     ]
     inputs.properties replaceProperties
     expand replaceProperties
